@@ -1,1 +1,1 @@
-[Place holder] a custome sidebar
+[Place holder] a custom sidebar
