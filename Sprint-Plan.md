@@ -1,4 +1,3 @@
-# Sprint Plan
 Our sprint process is a two week agile sprint starting on Thursday and completing on Wednesday two weeks later.
 
 ### Sprint 2020 Schedule
