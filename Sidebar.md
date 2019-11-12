@@ -5,7 +5,7 @@
 * [Eclipse Codewind Project](https://projects.eclipse.org/proposals/eclipse-codewind)
 
 **Community**
-* [Conferences,Events, and Meetups](https://github.com/eclipse/codewind/wiki/Events)
+* [Conferences,Events, and Meetups](https://github.com/eclipse/codewind/wiki/Codewind-Conferences,-Events,-and-Meetups)
 * [Community Calls](https://github.com/eclipse/codewind/wiki/Calls)
 
 **Contributing**
