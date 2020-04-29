@@ -16,7 +16,7 @@ For VS Code and Eclipse, this is only the test stage [(Jenkinsfile#134)](https:/
     - Described using regular kubernetes yaml [(Jenkinsfile#58)](https://github.com/eclipse/codewind-vscode/blob/master/Jenkinsfile#L58).
         - Pick any public docker image (you could build your own)
         - Use whatever user the dockerfile specifies
-    - Basically unlimited resources to run these through Eclipse infrastructure
+    - High resource limit means you are unlikely to have to wait for a node if you use this agent
     - You can spin off as many as you want as part of your build
         - But the pods will share a filesystem, for some reason - watch out for this especially when using parallel stages.
         - In VS Code the parallel stages execute in two different copies of the code to work around this [(Jenkinsfile#156)](https://github.com/eclipse/codewind-vscode/blob/master/Jenkinsfile#L156)
